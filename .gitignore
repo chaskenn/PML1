@@ -1,6 +1,9 @@
 # Prerequisites
 *.d
-
+venv/
+.venv/
+env/
+.env/
 # Object files
 *.o
 *.ko
